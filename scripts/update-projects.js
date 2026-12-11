@@ -5,7 +5,8 @@ const USERNAME = 'And3rsonTorres';
 const MAX_PROJECTS = 4;
 const THEME = 'neon';
 const EXCLUDE_REPOS = [
-  'and3rsontorres', // profile README repo
+  'and3rsontorres', // profile README repo+  
+  'fleetops-api', // excluded until initial code is pushed
   // Add any test/sandbox repository names in lowercase here to exclude them
 ];
 
