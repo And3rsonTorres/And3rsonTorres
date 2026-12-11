@@ -2,8 +2,8 @@ name: Update Featured Projects
 
 on:
   schedule:
-    # Runs automatically every day at 00:00 UTC
-    - cron: '0 0 * * *'
+      # Runs automatically on the 1st of every month at 00:00 UTC
+    - cron: '0 0 1 * *'
   workflow_dispatch: # Allows manual run anytime from the GitHub Actions tab
 
 permissions:
