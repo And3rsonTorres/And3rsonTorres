@@ -2,12 +2,16 @@ const fs = require('fs');
 const path = require('path');
 
 const USERNAME = 'And3rsonTorres';
-const MAX_PROJECTS = 4;
+const MAX_PROJECTS = 3;
 const THEME = 'neon';
 const EXCLUDE_REPOS = [
-  'and3rsontorres', // profile README repo+  
-  'fleetops-api', // excluded until initial code is pushed
-  // Add any test/sandbox repository names in lowercase here to exclude them
+  'and3rsontorres',       // profile README repo
+  'andersontorres',       // archived old portfolio
+  'cpp_porfolio',         // old school PDF folder
+  'drift',                // creative PWA prototype
+  'questdeck',            // creative PWA prototype
+  'obsidian-reader-pwa',  // creative PWA showcase (keep off resume/pins)
+  'fleetops-api',         // remove this line once PR #6 CI is green!
 ];
 
 const README_PATH = path.join(__dirname, '..', 'README.md');
